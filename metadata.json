@@ -1,0 +1,8 @@
+{
+  "name": "Wazir Workings",
+  "description": "An operational workspace and events hub for Wazir, featuring role-based task tracking, an interactive events calendar, team productivity insights, and AI-powered operational suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
